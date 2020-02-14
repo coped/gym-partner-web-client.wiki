@@ -1,3 +1,3 @@
-Welcome to the gym-ally-web-client wiki!
+Welcome to the gym-partner-web-client wiki!
 
 Documentation for this project is soon to come.
