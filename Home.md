@@ -2,9 +2,11 @@
 
 ### About
 
-This is the web client for the Gym Partner project. It's a React 16.12 application whose purpose is to provide an interface for Gym Partner, send data and user information to the correct Gym Partner API endpoints, and properly handle and receive JSON data sent to it from the Gym Partner API.
+This is the web client for the Gym Partner project. It's a React 16.12 single-page application whose purpose is to provide a web browser interface for Gym Partner, and properly communicate with the Gym Partner API as its back-end.
 
-Source code for the Gym Partner API can be found in the [gym-partner-api repository](https://github.com/coped/gym-partner-api).
+The other two applications involved in the Gym Partner project can be found here:
+* [Gym Partner API repository](https://github.com/coped/gym-partner-api)
+* [Gym Partner Android repository](https://github.com/coped/gym-partner-android)
 
 ### Setting up locally
 
