@@ -19,7 +19,7 @@ Be sure to have a recent version of [Node.js](https://nodejs.org/en/), [npm](htt
 And now you have the Gym Partner web client running locally on your machine! You can visit it at `http://localhost:3000`.
 
 ### Contributions
-I don't have a formalized set of procedures for open-source contributions to this project. If you'd like to make a contribution, open an issue or a pull request with a good explanation of your changes, and we can have a discussion from there.
+If you'd like to make a contribution, open an issue or a pull request with a good explanation of your changes, and we can have a discussion from there.
 
 ### Contact
 If you have any questions or concerns, feel free to send me an email at **dennisaaroncope@gmail.com**.
